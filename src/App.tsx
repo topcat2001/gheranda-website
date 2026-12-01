@@ -10,6 +10,7 @@ import { TeacherTraining } from './pages/TeacherTraining';
 import { Testimonials } from './pages/Testimonials';
 import { About } from './pages/About';
 import { Contact } from './pages/Contact';
+import { TermsAndConditions, PrivacyPolicy, RefundCancellationPolicy } from './pages/Policies';
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -185,6 +186,9 @@ function App() {
             <Route path="/testimonials" element={<Testimonials />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/refund-cancellation-policy" element={<RefundCancellationPolicy />} />
           </Routes>
         </main>
 

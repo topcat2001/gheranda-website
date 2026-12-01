@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { GraduationCap, Clock, Calendar, MapPin, CheckCircle2, Brain, Bot as Lotus, Award, X } from 'lucide-react';
 
 export const TeacherTraining = () => {
@@ -386,6 +387,7 @@ export const TeacherTraining = () => {
                   >
                     {isSubmitting ? 'Submitting...' : 'Submit Application'}
                   </button>
+<p className="text-sm text-gray-600">Our <Link className="underline" to="/privacy-policy">Privacy Policy</Link> explains how we handle information submitted in this form.</p>
                 </form>
               )}
             </div>

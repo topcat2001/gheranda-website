@@ -1,5 +1,6 @@
 import React from 'react';
 import { Instagram } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export const Footer = () => {
   return (
@@ -32,6 +33,12 @@ export const Footer = () => {
               className="h-16 w-auto"
             />
           </div>
+          <nav aria-label="Website policies" className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-gray-700">
+            <Link className="hover:text-yellow-700 underline underline-offset-4" to="/terms-and-conditions">Terms &amp; Conditions</Link>
+            <Link className="hover:text-yellow-700 underline underline-offset-4" to="/privacy-policy">Privacy Policy</Link>
+            <Link className="hover:text-yellow-700 underline underline-offset-4" to="/refund-cancellation-policy">Refund &amp; Cancellation Policy</Link>
+            <Link className="hover:text-yellow-700 underline underline-offset-4" to="/contact">Contact</Link>
+          </nav>
           <p className="text-sm text-gray-600 text-center">
             © {new Date().getFullYear()} Gheranda Institute. All rights reserved.
           </p>

@@ -1,0 +1,75 @@
+import { useEffect, type ReactNode } from 'react';
+import { Link } from 'react-router-dom';
+
+function PolicyPage({ title, children }: { title: string; children: ReactNode }) {
+  useEffect(() => {
+    document.title = `${title} | Gheranda Institute`;
+    window.scrollTo(0, 0);
+    return () => { document.title = 'Gheranda - The essence of yoga'; };
+  }, [title]);
+
+  return (
+    <article className="max-w-4xl mx-auto px-4 py-12 text-gray-700">
+      <h1 className="text-4xl font-serif text-yellow-700 mb-4">{title}</h1>
+      <p className="text-sm mb-8">Last updated December 1, 2026</p>
+      <div className="space-y-8 [&_h2]:text-2xl [&_h2]:font-serif [&_h2]:text-yellow-700 [&_h2]:mb-3 [&_p]:mb-3 [&_a]:underline [&_a]:underline-offset-4 [&_ul]:list-disc [&_ul]:pl-6 [&_li]:mb-2">
+        {children}
+        <section>
+          <h2>Contact Gheranda Institute</h2>
+          <p>For booking, policy, privacy or refund questions, email <a href="mailto:jk@gheranda.com">jk@gheranda.com</a> or call <a href="tel:+14253012277">+1 425-301-2277</a>.</p>
+          <address className="not-italic">Gheranda Institute<br />2324 1st Ave, Suite 310<br />Seattle, WA 98121, United States</address>
+        </section>
+      </div>
+      <nav aria-label="Website policies" className="flex flex-wrap gap-x-6 gap-y-3 mt-10 pt-6 border-t border-yellow-600/20 text-sm">
+        <Link className="underline" to="/terms-and-conditions">Terms &amp; Conditions</Link>
+        <Link className="underline" to="/privacy-policy">Privacy Policy</Link>
+        <Link className="underline" to="/refund-cancellation-policy">Refund &amp; Cancellation Policy</Link>
+        <Link className="underline" to="/contact">Contact</Link>
+      </nav>
+    </article>
+  );
+}
+
+export function TermsAndConditions() {
+  return (
+    <PolicyPage title="Terms & Conditions">
+      <section><h2>About these terms</h2><p>These terms apply to gheranda.com and bookings made directly with Gheranda Institute for yoga classes, teacher training, retreats, tours, workshops and events. Please read these terms and the <Link to="/refund-cancellation-policy">Refund &amp; Cancellation Policy</Link> before paying.</p><p>Program-specific terms supplied before payment form part of your booking. Any different cancellation conditions must be clearly disclosed and agreed before payment. Rights that apply under consumer law remain available.</p></section>
+      <section><h2>Program information and bookings</h2><p>Check the dates, location, price, currency, deposit, payment deadline and included services for your selected program. Ask us to clarify any details before paying. An inquiry or application alone does not confirm a place. Your booking is confirmed when we send written confirmation after the required payment and any applicable admission review.</p><p>Accommodation, meals, travel, visas, insurance and certification are included only where expressly stated in the program description or written booking confirmation. Certification depends on the attendance and assessment requirements disclosed for that training.</p></section>
+      <section><h2>Payments and program contributions</h2><p>The amount and currency payable, applicable charges and any balance due will be disclosed before payment. Payments may be collected through a payment provider or another method we agree with you. Payment authorization alone does not guarantee a place if availability or admission requirements remain outstanding.</p><p>Where a program describes a suggested donation or contribution, any agreed reduction and the amount required to reserve your place must be confirmed in writing. A payment connected with receiving training, accommodation or other benefits should not be assumed to be fully tax-deductible. Ask us for a receipt and obtain advice appropriate to your circumstances.</p></section>
+      <section><h2>Cancellations and changes</h2><p>Participant cancellations, organizer cancellations, postponements, duplicate payments and refund requests are covered by our <Link to="/refund-cancellation-policy">Refund &amp; Cancellation Policy</Link>. Changes to a program will be communicated to affected participants. If we cancel or substantially change the dates or location before the program starts, you may choose the refund described in that policy.</p></section>
+      <section><h2>Participation</h2><p>Choose practices appropriate to your abilities and tell the facilitator about relevant limitations. Consult a qualified healthcare professional if you are uncertain whether a practice is suitable for you. Yoga instruction is educational and does not replace medical diagnosis or treatment. You may pause or decline an activity.</p><p>Respect other participants, staff and venues. We may stop participation where conduct endangers others or seriously disrupts the program. Any refund in these circumstances will take account of services already provided and applicable law.</p></section>
+      <section><h2>Travel and independent providers</h2><p>You are responsible for your travel documents and independently arranged travel, insurance and accommodation. Where an independent provider has its own booking terms, we will identify those arrangements before you commit. If a third party is the seller of a service, its terms govern that transaction.</p></section>
+      <section><h2>Website materials and privacy</h2><p>Website text, photographs and teaching materials belong to Gheranda Institute or their respective owners. Obtain permission before reproducing or distributing them beyond uses permitted by law. Our <Link to="/privacy-policy">Privacy Policy</Link> explains how information is handled. External websites and payment providers have their own terms and privacy practices.</p></section>
+      <section><h2>Updates and questions</h2><p>We may update these terms for future website use and bookings. Changes will be dated on this page. An update does not retrospectively reduce refund rights agreed for an existing booking. Contact us with any question or complaint so we can work toward a resolution.</p></section>
+    </PolicyPage>
+  );
+}
+
+export function PrivacyPolicy() {
+  return (
+    <PolicyPage title="Privacy Policy">
+      <section><h2>Who handles your information</h2><p>Gheranda Institute operates gheranda.com. This policy explains how information is handled when you visit the website, contact us, apply for training or book a program.</p></section>
+      <section><h2>Information you provide</h2><ul><li>Our contact form asks for your name, email address, subject and message.</li><li>Our training application asks for your first and last name, email address, selected program, years of yoga practice and comments.</li><li>Booking correspondence may include contact details, program choices, payment amount, currency, transaction reference and refund information.</li></ul><p>Please provide only information needed for your inquiry. Avoid sending card numbers, passwords, government identity documents or detailed medical records through the website forms.</p></section>
+      <section><h2>How information is used</h2><p>We use this information to respond to inquiries, assess applications, administer bookings, communicate practical program details, reconcile payments, handle refunds and complaints, and meet recordkeeping obligations. Contact us if you wish to stop optional promotional communications.</p></section>
+      <section><h2>Hosting, forms and payments</h2><p>The website and its forms use Netlify. Form submissions are processed through Netlify, and hosting services may process technical information such as IP address, browser details, request timestamps and pages requested for delivery and security.</p><p>If you make a payment through a payment provider, that provider handles the payment credentials under its own privacy policy. We use booking and transaction information to confirm payments and manage refunds. Do not send payment credentials to us by email or through the inquiry forms.</p><p>Read <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener noreferrer">Netlify’s privacy policy</a> and the privacy notice of the provider displayed at your payment checkout.</p></section>
+      <section><h2>Embedded content and external resources</h2><p>The testimonials page embeds Instagram videos. When these embeds load or you interact with them, Meta may receive information such as your IP address, browser information and the referring page, and may use cookies or similar technologies under its own policy. The website also loads fonts and some images from external providers, which receive the requests needed to deliver that content.</p><p>Third-party websites opened from our links have their own privacy practices. You can manage cookies through your browser settings, although blocking third-party content may affect embedded videos. Read <a href="https://privacycenter.instagram.com/policy/" target="_blank" rel="noopener noreferrer">Instagram’s privacy policy</a>.</p></section>
+      <section><h2>Sharing and international processing</h2><p>We share relevant information with service providers that support our website, communications, bookings and payments, and with program partners where needed to deliver the arrangement you booked. We may disclose records when required by law or to address fraud or security incidents.</p><p>Gheranda Institute is based in the United States and offers programs in other countries. Your information may be processed in the United States, the country of your program, and countries where our service providers operate.</p></section>
+      <section><h2>Retention and security</h2><p>We retain information for the period reasonably needed to answer your inquiry, administer your booking, resolve disputes and meet accounting or legal obligations. Information needed for those obligations may remain after a deletion request. Access is limited to people and providers who need the information for those purposes. No internet transmission or storage system can be guaranteed completely secure.</p></section>
+      <section><h2>Your requests</h2><p>Email jk@gheranda.com to request access to, correction of or deletion of your information, or to ask about restricting its use. We may need to verify your identity. We will handle requests in accordance with applicable law and explain any reason information must be retained. Depending on where you live, additional privacy rights and complaint routes may be available.</p></section>
+      <section><h2>Children and policy updates</h2><p>Parents or guardians should contact us before submitting personal information about a child or booking a child into a program. If you believe a child’s information has been submitted inappropriately, contact us so we can review and address it.</p><p>We may update this policy when our website or practices change. The date at the top identifies the latest revision.</p></section>
+    </PolicyPage>
+  );
+}
+
+export function RefundCancellationPolicy() {
+  return (
+    <PolicyPage title="Refund & Cancellation Policy">
+      <section><h2>Scope</h2><p>This policy covers payments made directly to Gheranda Institute for classes, teacher training, retreats, tours, workshops and events. It applies to new bookings made after publication. Existing bookings retain the cancellation terms supplied when booked. Any program-specific variation must be clearly disclosed and agreed before payment. Mandatory consumer rights continue to apply.</p></section>
+      <section><h2>If you cancel</h2><p>Send your cancellation to <a href="mailto:jk@gheranda.com">jk@gheranda.com</a>. We use the date we receive your email and the program’s local start date to calculate notice.</p><div className="overflow-x-auto"><table className="w-full text-left border-collapse"><caption className="sr-only">Participant cancellation refunds and credits</caption><thead><tr><th scope="col" className="border-b p-3">Notice before the program starts</th><th scope="col" className="border-b p-3">Refund or program credit</th></tr></thead><tbody><tr><td className="border-b p-3">30 or more calendar days</td><td className="border-b p-3">100%, including any reservation deposit</td></tr><tr><td className="border-b p-3">Fewer than 30 calendar days</td><td className="border-b p-3">100% of payments credited toward another Gheranda Institute program</td></tr></tbody></table></div><p className="mt-4">For cancellations received fewer than 30 days before the program starts, the amount paid, including any reservation deposit, is available as credit toward another Gheranda Institute program. Email us to arrange the transfer. Any difference in the price of your selected program will be confirmed before you book. Rights available under applicable law continue to apply.</p></section>
+      <section><h2>If we cancel or postpone</h2><p>If Gheranda Institute cancels before a program starts, we will offer a full refund of the program payments made to us, including the deposit. If we postpone or substantially change the dates or location, you may choose a full refund instead of accepting the change.</p><p>If we end a program early, we will refund the portion of payments attributable to services we do not provide. Independently booked flights, visas, insurance and accommodation are subject to the terms of their providers.</p></section>
+      <section><h2>Duplicate, incorrect or failed payments</h2><p>Contact us promptly if you believe you were charged twice, paid the wrong amount, or were charged without receiving booking confirmation. Include the date, amount, currency and transaction reference. We will investigate and refund verified duplicate or erroneous charges. Failed or pending transactions may also be reversed by your bank or payment provider.</p></section>
+      <section><h2>Requesting and receiving a refund</h2><p>Email your name, booking or program details, cancellation date and payment reference to jk@gheranda.com. Do not include your full card number, CVV, PIN or password.</p><p>We aim to respond within 3 business days and communicate a decision within 7 business days of receiving the information needed to assess your request. Approved refunds will be initiated within 7 business days of approval to the original payment method. Banks and payment providers may take a further 5–10 business days, or longer for some international transactions, to credit the funds. Contact us if a refund has not arrived so we can help trace it.</p><p>Refunds are issued in the original transaction currency where supported. Exchange-rate changes and charges applied independently by your bank or payment provider may affect the amount credited in your home currency.</p></section>
+      <section><h2>Voluntary donations</h2><p>For a voluntary donation separate from a program booking, contact us promptly if the payment was unauthorized, duplicated or made in error. We will review the request and refund verified payment errors. A contribution connected to a program reservation is covered by the booking rules above.</p></section>
+    </PolicyPage>
+  );
+}

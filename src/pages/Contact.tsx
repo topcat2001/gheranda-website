@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail } from 'lucide-react';
 
 export const Contact = () => {
@@ -179,6 +180,7 @@ export const Contact = () => {
               >
                 {isSubmitting ? 'Sending...' : 'Send Message'}
               </button>
+<p className="text-sm text-gray-600">Our <Link className="underline" to="/privacy-policy">Privacy Policy</Link> explains how we handle information submitted in this form.</p>
             </form>
           </div>
 
