@@ -57,11 +57,29 @@ export const About = () => {
                 teaching yoga and conducting yoga tours. He lives in India and the US and is an E-RYT 500 trained in both India 
                 with his traditional guru and with renowned western teachers including Shiva Rea, David Swenson, Bikram Choudhuri,
                 and many others. He was initiated in the Saiva Siddhanta school at an early age while growing up in India by his 
-                guru.He has taught for nearly 15 years and developed his own style that combines both the traditional 
+                guru. He has taught for nearly 15 years and developed his own style that combines both the traditional 
                 and modern techniques.
 
            </p>
-           <p>
+              <div className="border-l-2 border-yellow-600/40 pl-5 space-y-4">
+                <h3 className="text-xl font-serif text-yellow-700">Our Lineage: Tirumular and the Thirumandiram</h3>
+                <p className="text-gray-700">
+                  JK's initiation in the Tamil Śaiva Siddhānta tradition forms an important foundation of Gheranda Institute.
+                  We honour Śiva as the source of the teachings and draw inspiration from the sages Tirumular, Patañjali and Gheraṇḍa.
+                </p>
+                <p className="text-gray-700">
+                  The Thirumandiram (திருமந்திரம்), attributed to the Tamil sage Tirumular, is a central text in our teacher training.
+                  Its teachings on ethical living, the body, breath, meditation and spiritual realisation inform our approach to yoga.
+                  We study it alongside the classical Sanskrit yoga texts, modern anatomy and contemporary teaching methods,
+                  welcoming students of all backgrounds and beliefs.
+                </p>
+                <blockquote className="text-yellow-800 font-serif text-lg space-y-2">
+                  <p lang="ta">யான்பெற்ற இன்பம் பெறுக இவ் வையகம்</p>
+                  <p>“May this world receive the joy I have known.”</p>
+                  <footer className="text-sm text-gray-600">— Tirumular, Thirumandiram, verse 85</footer>
+                </blockquote>
+              </div>
+              <p className="text-gray-700">
                 JK's tours are enhanced by his in-depth knowledge of India and yoga, his experience as a current 
                 docent at the Seattle Art Museum, his extensive network of family and friends in India and his 
                 fluency in Indian languages including Tamil, Hindi and Sanskrit.
