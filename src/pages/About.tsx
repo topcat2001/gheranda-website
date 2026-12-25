@@ -1,5 +1,26 @@
 import { ScrollText } from 'lucide-react';
 
+const teachers = [
+  {
+    name: 'Elisa',
+    photo: '/elisa.webp',
+    bio: [
+      'Elisa is a 500-hour certified yoga teacher and psychological counsellor. Her work draws on the traditional wisdom of yoga and psychology-informed approaches to personal development, with a particular interest in self-inquiry and the study of consciousness.',
+      'The Yoga Sutras of Patanjali have a special place in her practice, particularly their exploration of the mind and the cessation of its fluctuations. She is also interested in exploring the connections and complementarities between Patanjali’s teachings, the Vedas, Hatha Yoga and the wisdom of Thirumular.',
+      'As a Vipassana meditator she values direct experience and the cultivation of awareness and equanimity. Her interests also extend to artistic expression, especially watercolour painting and the therapeutic potential of art. Through her teaching, she hopes to encourage self-discovery and a deeper engagement with yoga beyond physical practice.',
+    ],
+  },
+  {
+    name: 'Ksenia',
+    photo: '/ksenia.webp',
+    bio: [
+      'Ksenia is a 200-hour Yoga Alliance-certified yoga teacher specialising in Hatha, Vinyasa and Restorative Yoga. She teaches internationally, both on land and at sea, and hosts her own retreats centred around immersive wellness experiences.',
+      'Her classes draw inspiration from Tantric philosophy and integrate pranayama and meditation. She aims to inspire students to live their dharma and embrace life to its fullest.',
+      'Her vision is to host international retreats combining yoga, metaphysical exploration and surfing, with an emphasis on play, discovery and meaningful human connection.',
+    ],
+  },
+];
+
 export const About = () => {
   return (
     <div className="min-h-screen pt-16">
@@ -20,8 +41,14 @@ export const About = () => {
           </div>
         </div>
 
+        <nav aria-label="About sections" className="mb-10 flex flex-wrap justify-center gap-x-5 sm:gap-x-10 border-y border-yellow-700/25 text-sm sm:text-base font-medium text-yellow-800">
+          <a className="py-3 hover:underline underline-offset-4" href="#founder">Our Founder</a>
+          <a className="py-3 hover:underline underline-offset-4" href="#teachers">Teachers</a>
+          <a className="py-3 hover:underline underline-offset-4" href="#partner-teachers">Partner Teachers</a>
+        </nav>
+
         {/* Our Founder Section */}
-        <div className="grid md:grid-cols-3 gap-8 mb-12 items-start">
+        <div id="founder" className="scroll-mt-28 grid md:grid-cols-3 gap-8 mb-12 items-start">
           <div className="md:col-span-2">
             <div className="bg-white/80 rounded-lg p-8 space-y-6">
               <h2 className="text-2xl font-serif text-yellow-600">Our Founder</h2>
@@ -83,8 +110,26 @@ export const About = () => {
           </div>
         </div>
 
+        <section id="teachers" aria-labelledby="teachers-title" className="scroll-mt-28 mb-12 space-y-6">
+          <h2 id="teachers-title" className="text-2xl font-serif text-yellow-600">Teachers</h2>
+          {teachers.map(({ name, photo, bio }) => (
+            <article key={name} className="grid md:grid-cols-3 gap-6 md:gap-8 items-start">
+              <img
+                src={photo}
+                alt={name}
+                loading="lazy"
+                className="mx-auto w-full max-w-xs aspect-[4/5] object-cover object-top rounded-lg shadow-lg md:col-start-3 md:row-start-1"
+              />
+              <div className="md:col-span-2 md:row-start-1 bg-white/80 rounded-lg p-6 sm:p-8 space-y-4">
+                <h3 className="text-xl font-medium text-yellow-700">{name}</h3>
+                {bio.map(paragraph => <p key={paragraph} className="text-gray-700">{paragraph}</p>)}
+              </div>
+            </article>
+          ))}
+        </section>
+
         {/* Partner Teachers Section */}
-        <h2 className="text-2xl font-serif text-yellow-600 mb-6">Partner Teachers (Past and Present)</h2>
+        <h2 id="partner-teachers" className="scroll-mt-28 text-2xl font-serif text-yellow-600 mb-6">Partner Teachers</h2>
         
         {/* Molly Lannon Kenny */}
         <div className="grid md:grid-cols-3 gap-8 mb-10 items-start">
