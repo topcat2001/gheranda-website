@@ -51,7 +51,7 @@ function App() {
                     `${isActive ? 'text-yellow-600' : 'text-gray-600 hover:text-yellow-600'} transition-colors text-lg font-medium`
                   }
                 >
-                  Yoga Tours
+                  Tours/Events
                 </RouterNavLink>
                 <RouterNavLink
                   to="/past-tours"
@@ -130,7 +130,7 @@ function App() {
                     } transition-colors text-lg font-medium`
                   }
                 >
-                  Yoga Tours
+                  Tours/Events
                 </RouterNavLink>
                 <RouterNavLink
                   to="/past-tours"
