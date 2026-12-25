@@ -39,6 +39,15 @@ export const YogaTours = () => {
   return (
     <section id="yoga-tours" className="px-4">
       <div className="max-w-7xl mx-auto">
+        <div className="border border-yellow-600/20 rounded-lg p-8 mb-12 hover:border-yellow-600/40 transition-colors bg-white/80">
+          <h3 className="text-2xl font-serif text-yellow-600 mb-4">Goa Yoga Festival</h3>
+          <p className="text-gray-700 mb-6">
+            Join us in Arambol, Goa, for a two-day celebration of yoga and community.
+          </p>
+          <a href="https://goayogafestival.com" className="inline-block bg-yellow-600 text-white px-6 py-2 rounded-full font-medium hover:bg-yellow-700 transition-colors">
+            Festival Details
+          </a>
+        </div>
         <TourCard
           startDate="Jan 21st"
           endDate="Feb 3rd"
