@@ -11,7 +11,7 @@ export const Home = () => {
           
           <div className="space-y-6 text-gray-600">
             <p className="text-xl">
-              Gheranda Institute is a 501(c)(3) non-profit that aims to spread authentic yoga teachings.
+              Gheranda Institute is a non-profit (501(c)(3) registered in the US) that aims to spread authentic yoga teachings.
             </p>
             
             <p className="text-lg">
